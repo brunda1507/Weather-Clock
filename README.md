@@ -30,7 +30,15 @@ weather-Clock/
 ├── weather_clock.ino   # Main application logic & UI rendering
 └── README.md           # Project documentation
 ```
-
+**Hardware Setup**
+```text
+ OLED            ESP32
+ GND  -------->  GND
+ VCC  -------->  3V3
+ SCL  -------->  GPIO22
+ SDA  -------->  GPIO21
+ * Feel free to connect the components directly or use breadboard to create junctions.
+```
 **Setup / Credentials Note:**
 
 * ArduinoIDE was used for code editing.
