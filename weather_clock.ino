@@ -12,7 +12,7 @@ const char* backup_password  = "YOUR BACKUP WIFI PASSWORD HERE";
 
 
 const char* apiKey = "YOUR API KEY HERE";
-const char* city   = "Bengaluru";
+const char* city   = "YOUR CITY NAME HERE";
 
 
 U8G2_SH1106_128X64_NONAME_F_HW_I2C u8g2(U8G2_R2, U8X8_PIN_NONE);
